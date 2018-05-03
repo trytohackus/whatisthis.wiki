@@ -1,1 +1,1 @@
-# WIP
+To do this the only thing you need to do is going to [request-access respository](https://github.com/trytohackus/request-access) and create a new issue telling us who you are and what role will you adopt.
