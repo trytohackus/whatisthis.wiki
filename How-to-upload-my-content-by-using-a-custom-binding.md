@@ -6,25 +6,23 @@ In the config:
 
 (githack)
 
-uploadmode=0
+copyfiles=true|false
 
-#0 = Don't use local gitignore
+#true = Copy to copypath
 
-#1 = Using gitignore file
+#false = Don't copy
 
-copymode=0 
+ignoremode=0 
 
-#0 = Don't copy anything and upload.
+#0 = Don't use ignorefile.
 
-#1 = Copy to "copyfolder" path.
+#1 = Use default gitignore file.
 
-#2 = Copy to "copyfolder" using gitignore file.
-
-#3 = Copy to "copyfolder" using custom ignore file.
+#2 = Use custom ignore file.
 
 uploadurl=...git #The repo url to upload it
 
-copyfolder=...
+copypath=...
 
 (githackwhitelist)
 #This config file is the opposite of .gitignore file and this is used to tell the script what files will it upload.
