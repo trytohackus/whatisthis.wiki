@@ -5,15 +5,25 @@ Three scripts, one used to generate default config and the other to read config 
 In the config:
 
 (githack)
+
 uploadmode=0
+
 #0 = Don't use local gitignore
+
 #1 = Using gitignore file
+
 copymode=0 
+
 #0 = Don't copy anything and upload.
+
 #1 = Copy to "copyfolder" path.
+
 #2 = Copy to "copyfolder" using gitignore file.
+
 #3 = Copy to "copyfolder" using custom ignore file.
+
 uploadurl=...git #The repo url to upload it
+
 copyfolder=...
 
 (githackwhitelist)
