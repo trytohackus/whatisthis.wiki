@@ -6,13 +6,13 @@ In the config:
 
 (githack)
 
-copyfiles=true|false
+localcopy=true|false
 
 #true = Copy to copypath
 
 #false = Don't copy
 
-ignoremode=0 
+ignoremode=0|1|2
 
 #0 = Don't use ignorefile.
 
