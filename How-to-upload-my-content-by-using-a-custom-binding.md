@@ -38,7 +38,7 @@ Also, we have a small configuration file called `githack`, we will explain it:
 
 `1 = Use default gitignore file.`
 
-`2 = Use custom ignore file.`
+`2 = Use custom ignore file: githackignore, this file have to be created on your repo, it will act like a .gitignore file.`
 
 * uploadurl=...git `The repo url to upload it. The same link that you use to clone.`
 
