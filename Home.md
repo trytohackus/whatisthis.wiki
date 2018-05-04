@@ -10,7 +10,7 @@ One suggestion is to upload only assembly files to make it more challenging.
 	*
 	*/
 
-	# Except .gitignore, exe and dll assemblies
+	# ... except .gitignore, exe and dll assemblies
 	!.gitignore
 	!*.exe
 	!*.dll
