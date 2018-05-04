@@ -40,9 +40,9 @@ Also, we have a small configuration file called `githack`, we will explain it:
 
 `2 = Use custom ignore file.`
 
-* uploadurl=...git #The repo url to upload it.
+* uploadurl=...git `The repo url to upload it. The same link that you use to clone.`
 
-* copypath=... #The path you will copy it. (Linux path, not Windows). Only if localcopy is set to true
+* copypath=... `The path you will copy it. (Linux path, not Windows). Only if localcopy is set to true.`
 
 
 ***
