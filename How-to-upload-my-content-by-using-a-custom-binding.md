@@ -22,29 +22,30 @@ In this way, we will build the following command:
 
 So, when we want to upload any change to this organization, we only have to call `git bind`.
 
-Three scripts, one used to generate default config and the other to read config and upload it.
+This is very useful, because when you have any `bindings.sh` file on your local directory you can call this command and make what bindings.sh says to do.
 
-In the config:
+Also, we have a small configuration file called `githack`, we will explain it:
 
-(githack)
+* localcopy=true|false
 
-localcopy=true|false
+`true = Copy to copypath`
 
-#true = Copy to copypath
+`false = Don't copy`
 
-#false = Don't copy
+* ignoremode=0|1|2
 
-ignoremode=0|1|2
+`0 = Don't use ignorefile.`
 
-#0 = Don't use ignorefile.
+`1 = Use default gitignore file.`
 
-#1 = Use default gitignore file.
+`2 = Use custom ignore file.`
 
-#2 = Use custom ignore file.
+* uploadurl=...git #The repo url to upload it.
 
-uploadurl=...git #The repo url to upload it
+* copypath=... #The path you will copy it. (Linux path, not Windows). Only if localcopy is set to true
 
-copypath=...
 
-(githackwhitelist)
-#This config file is the opposite of .gitignore file and this is used to tell the script what files will it upload.
+***
+
+
+If you are a Windows user remember you need Git Bash or Ubuntu Feature enabled in Windows.
