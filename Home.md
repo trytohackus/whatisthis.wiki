@@ -8,12 +8,12 @@ One suggestion is to upload only assembly files to make it more challenging.
 
 	# Ignore everything ...
 	*
-	*/
 
 	# ... except .gitignore, exe and dll assemblies
 	!.gitignore
 	!*.exe
 	!*.dll
+        !*/ # We need to keep subdirs (https://stackoverflow.com/a/11853075/3286975)
 
 
 ***
